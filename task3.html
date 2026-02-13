@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Task 3 (table)</title>
+        <style>
+            table, th, td {
+                border-style:ridge;
+                border-collapse: collapse;
+                border-width: 3px;
+                border-color: black;
+            }
+            th, td {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <table style="width: 50%;">
+            <tr>
+                <th colspan="6">Time table</th>
+            </tr>
+            <tr>
+                <td rowspan="6">hours</td>
+                <th>mon</th>
+                <th>tues</th>
+                <th>wed</th>
+                <th>thurs</th>
+                <th>fri</th>
+            </tr>
+            <tr>
+                <td>science</td>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+                <td>arts</td>
+            </tr>
+            <tr>
+                <th colspan="5">lunch</th>
+            </tr>
+            <tr>
+                <td>science</td>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+                <td rowspan="2">project</td>
+            </tr>
+            <tr>
+                <td>science</td>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+            </tr>
+        </table>
+    </body>
+</html>
