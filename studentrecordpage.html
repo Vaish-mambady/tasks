@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+        }
+        nav {
+            background-color: #f4f4f4;
+            padding: 10px;
+            position: sticky;
+            top: 50px; /* below fixed header */
+        }
+        .container {
+            margin-top: 120px; /* space for fixed header and sticky nav */
+        }
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #ddd;
+        }
+        .relative-box {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            background-color: lightblue;
+            margin: 20px;
+        }
+        .absolute-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: red;
+            color: white;
+            padding: 5px;
+        }
+        .z-index-box {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+        }
+        .box1 {
+            background-color: red;
+            top: 50px;
+            left: 50px;
+            z-index: 1;
+        }
+        .box2 {
+            background-color: blue;
+            top: 70px;
+            left: 70px;
+            z-index: 2;
+        }
+        .box3 {
+            background-color: green;
+            top: 90px;
+            left: 90px;
+            z-index: 3;
+        }
+        .float-left {
+            float: left;
+            width: 50%;
+            background-color: lightyellow;
+            padding: 10px;
+        }
+        .float-right {
+            float: right;
+            width: 50%;
+            background-color: lightcyan;
+            padding: 10px;
+        }
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
+<body>
+    <header>Fixed Header</header>
+    <nav>Sticky Navbar</nav>
+    <div class="container">
+        <h1>Student Records</h1>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Grade</th>
+                        <th>Subject</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Doe</td>
+                        <td>20</td>
+                        <td>A</td>
+                        <td>Math</td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>21</td>
+                        <td>B</td>
+                        <td>Science</td>
+                    </tr>
+                    <tr>
+                        <td>Bob Johnson</td>
+                        <td>19</td>
+                        <td>A</td>
+                        <td>English</td>
+                    </tr>
+                    <tr>
+                        <td>Alice Brown</td>
+                        <td>22</td>
+                        <td>C</td>
+                        <td>History</td>
+                    </tr>
+                    <tr>
+                        <td>Charlie Wilson</td>
+                        <td>20</td>
+                        <td>B</td>
+                        <td>Art</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Positioning Examples</h2>
+        <div class="relative-box">
+            Relative Box
+            <div class="absolute-badge">Badge</div>
+        </div>
+
+        <h2>Z-Index Example</h2>
+        <div style="position: relative; height: 200px;">
+            <div class="z-index-box box1">Box 1 (z-index: 1)</div>
+            <div class="z-index-box box2">Box 2 (z-index: 2)</div>
+            <div class="z-index-box box3">Box 3 (z-index: 3)</div>
+        </div>
+
+        <h2>Float Layout</h2>
+        <div class="clearfix">
+            <div class="float-left">
+                <p>Left column content. This is floated left.</p>
+            </div>
+            <div class="float-right">
+                <p>Right column content. This is floated right.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

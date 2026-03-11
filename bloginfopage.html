@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="icon" type="icon/x-image" href="flower.png">
+</head>
+<style>
+    #page{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: rgb(255, 234, 237);
+        opacity: 0.8;
+        font-size: 20px;
+    }
+    #mainheading{
+        text-shadow: 20px;
+        text-align: center;
+    }
+    #content{
+        text-align: center;
+    }
+    h4{
+        text-decoration: underline rgb(6, 120, 124);
+        text-align: center;
+    }
+    #navigation{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: auto;
+        background-color: #333;
+        top: 0;
+        background-color: pink;
+    }
+    a:link{
+        color: darksalmon;
+    }
+    a:visited{
+        color: brown;
+    }
+    a:hover{
+        color: chartreuse;
+        text-shadow: 20px;
+    }
+    a:active{
+        color: rgb(81, 81, 255);
+        text-decoration: wavy;
+    }
+    span.a{
+        display: inline-block;
+        width: 100px;
+        height: 100px;
+        padding: 5px;
+        border: 1px solid skyblue;    
+        background-color: rgb(255, 196, 251); 
+
+    }
+    span.b{
+        display: block;
+        width: 100px;
+        height: 100px;
+        border: 1px solid slateblue;
+        background-color: rgb(255, 196, 251); 
+
+    }
+    span.c{
+        display: inline-block;
+        width: 100px;
+        height: 100px;
+        border: 1px solid slategray;
+        background-color: rgb(255, 196, 251); 
+
+    }
+    #table{
+        overflow-x: auto;
+    }
+    table{
+        width: 100%;
+    }
+    table,td,th{
+        text-align: center;
+        border: 1px solid brown;
+        border-collapse: collapse;
+        padding: auto;
+    }
+    th{
+        background-color: rgba(255, 213, 221, 0.89);
+    }
+    tr:nth-child(even){
+        background-color: darksalmon;
+    }
+    tr:hover{
+        background-color: gold;
+    }
+    #id1{
+        position: relative;
+        left: 120px;
+        background-color: skyblue;
+        float: right;
+    }
+    #id2{
+        position: fixed;
+        background-color: cadetblue;
+    }
+    #id3{
+        position: absolute;
+        background-color: coral;
+        top: 80px;
+        right: 0px;
+    }
+    #id4{
+        float: left;
+        background-color: darkgreen;
+        padding: 5px;
+    }
+    img{
+        z-index: -1;
+    }
+</style>
+<body>
+<!--
+•	1 Main heading
+•	1 Subheading
+•	2 Paragraphs
+•	3 Navigation links
+•	1 Ordered list
+•	1 Unordered list
+•	3 Boxes (div elements)
+    -->
+    <div id="page">
+        <div id="navigation">
+            <h2>Navigation links</h2>
+            <ul style="list-style-type: none;">
+            <li><a href="#para1">Jump to paragraph 1</a></li>
+            <li><a href="#para2">Jump to paragraph 2</a></li>
+            <li><a href="#para3">Jump to paragraph 3</a></li>
+            <li><a href="#ol">Jump to ordered list</a></li>
+            <li><a href="#ul">Jump to unordered list</a></li>
+            <li><a href="#table">Jump to table</a></li>
+            </ul>
+        </div>
+        <h1 id="mainheading"> WELCOME TO MY BLOG </h1>
+        <h4>this blog was created on 10 <sup>th</sup> march 2026</h4>
+        <div id="content">
+        <p id="para1">
+            Flowers, <span class="a"> flowers</span> also known as blossoms and blooms, are the reproductive structures of flowering plants. <br> 
+            Typically, they are structured in four circular levels around the end of a stalk. These include: <br>
+            sepals, which are modified leaves that support the flower; petals, often designed to attract pol <br>
+            linators; male stamens, where pollen is presented; and female gynoecia, where pollen is received <br>
+            and its movement is facilitated to the egg. When flowers are arranged in a group, they are known <br>
+            collectively as an inflorescence. <br>
+        </p>
+        <p id="para2">
+            Flowers, also known as blossoms and blooms, <span class="b"> flowers</span> are the reproductive structures of flowering plants. <br> 
+            Typically, they are structured in four circular levels around the end of a stalk. These include: <br>
+            sepals, which are modified leaves that support the flower; petals, often designed to attract pol <br>
+            linators; male stamens, where pollen is presented; and female gynoecia, where pollen is received <br>
+            and its movement is facilitated to the egg. When flowers are arranged in a group, they are known <br>
+            collectively as an inflorescence. <br>
+        </p>
+        <p id="para3">
+            Flowers, also known as blossoms and blooms, <span class="c"> flowers</span> are the reproductive structures of flowering plants. <br> 
+            Typically, they are structured in four circular levels around the end of a stalk. These include: <br>
+            sepals, which are modified leaves that support the flower; petals, often designed to attract pol <br>
+            linators; male stamens, where pollen is presented; and female gynoecia, where pollen is received <br>
+            and its movement is facilitated to the egg. When flowers are arranged in a group, they are known <br>
+            collectively as an inflorescence. <br>
+        </p>
+        </div>
+        <div id="Lists">
+            <ol id="ol">
+                Types of flowers:
+                <li> rose </li>
+                <li> lily </li>
+                <li> lotus </li>
+                <li> orchids </li>
+            </ol>
+            <ul id="ul">
+                Common flower colours:
+                <li> red </li>
+                <li> pink </li>
+                <li> white </li>
+                <li> yellow </li>
+            </ul>
+        </div>
+        <div id="table">
+            <table>
+            <tr>
+                <th>mon</th>
+                <th>tues</th>
+                <th>wed</th>
+                <th>thurs</th>
+            </tr>
+            <tr>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+                <td>arts</td>
+            </tr>
+            <tr>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+                <td>arts</td>
+            </tr>
+            <tr>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+                <td>arts</td>
+            </tr>
+            <tr>
+                <td>science</td>
+                <td>maths</td>
+                <td>science</td>
+                <td>maths</td>
+            </tr>
+        </table>
+        </div>
+        <div id="id1">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio, aliquid fugit blanditiis aspernatur vitae doloremque odit voluptate impedit, expedita quas tempora adipisci tempore! Facilis dolores iure rem, eos corporis voluptatem?
+        </div>
+        <div id="id2">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non facere doloremque autem ullam incidunt dicta nobis aspernatur alias, illo aut. Magnam nemo officia similique esse quaerat non culpa tenetur sapiente!
+        </div>
+        <div id="id3">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non facere doloremque autem ullam incidunt dicta nobis aspernatur alias, illo aut. Magnam nemo officia similique esse quaerat non culpa tenetur sapiente!
+        </div>
+        <div id="id4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis natus nulla sapiente unde aliquam inventore ducimus impedit aut dolorem adipisci quaerat repellat maxime quis provident ut sequi, ratione aspernatur vero!
+        </div>
+        <p>Image z index</p>
+        <img src="flower.png" alt="flower" width="100px" height="100px">
+    </div>
+</body>
+</html>

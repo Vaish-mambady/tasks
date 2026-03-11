@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="icon" type="image" href="flower.png">
+</head>
+<style>
+    body {
+        background-color: rgb(254, 215, 215);
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+    }
+    #loginbox {
+        background-color: bisque;
+        padding: 20px;
+        border: 1px solid black;
+        width: 300px;
+        margin: 0 auto;
+    }
+    #card {
+        background-color: rgb(236, 202, 231);
+        padding: 20px;
+    }
+    input {
+        width: 100%;
+        padding: 8px;
+        margin: 10px 0;
+        box-sizing: border-box;
+    }
+    button {
+        background-color: rgb(188, 225, 151);
+        padding: 8px 16px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <div id="loginbox">
+        <h1>LOGIN</h1>
+        <div id="card">
+            <form id="loginform">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <div>
+        <h2>FLOWER</h2>
+        <a href="wiki.html"><img src="flower.png" alt="flower"></a>
+    </div>
+</body>
+<script>
+    document.getElementById("loginform").onsubmit = function(event) {
+        event.preventDefault();
+        const name1 = document.getElementById("username").value;
+        const pass1 = document.getElementById("password").value;
+        const name = "abc";
+        const pass = "pass";
+        if (name1 === name && pass1 === pass) {
+            alert("Logged In!!!");
+        } else {
+            alert("False information, try again!!");
+        }
+    };
+</script>
+</html>

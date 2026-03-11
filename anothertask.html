@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task2</title>
+</head>
+<style>
+    span.inline{
+        text-align: center;
+        display: inline;
+        background-color: aquamarine;
+    }
+    span.inline-block{
+        text-align: center;
+        display: inline-block;
+        background-color: chocolate;
+        width: 150px;
+        height: 100px;
+    }
+    .nav {
+        background-color: rgb(255, 255, 181); 
+        list-style-type: none;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    .nav li {
+        display: inline-block;
+        font-size: 20px;
+        padding: 10px;
+    }
+    .nav li a {
+        text-decoration:none;
+    }
+    .nav li a:hover {
+        background-color:rgb(154, 143, 143);
+        padding:10px;
+    }
+    #img1{
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .centered-box {
+        width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+        background-color: lightblue;
+        padding: 20px;
+        text-align: center;
+        border: 2px solid navy;
+    }
+    .left-box {
+        width: 300px;
+        float: left;
+        background-color: lightblue;
+        padding: 20px;
+        text-align: center;
+        border: 2px solid navy;
+    }
+    .right-box {
+        width: 300px;
+        float: right;
+        background-color: lightblue;
+        padding: 20px;
+        text-align: center;
+        border: 2px solid navy;
+    }
+    .clearfix::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+    .float-left {
+        float: left;
+        width: 45%;
+        background-color: lightgreen;
+        padding: 10px;
+        margin: 5px;
+    }
+    .float-right {
+        float: right;
+        width: 45%;
+        background-color: lightcoral;
+        padding: 10px;
+        margin: 5px;
+    }
+    .container {
+        border: 1px solid black;
+        margin: 20px 0;
+    }
+    .position-left {
+        position: absolute;
+        left: 0;
+        width: 200px;
+        height: 100px;
+        background-color: lightyellow;
+        padding: 10px;
+    }
+    .position-right {
+        position: absolute;
+        right: 0;
+        width: 200px;
+        height: 100px;
+        background-color: lightcyan;
+        padding: 10px;
+    }
+    .position-container {
+        position: relative;
+        height: 120px;
+        border: 1px solid black;
+        margin: 20px 0;
+    }
+    .vertical-center {
+        width: 300px;
+        height: 100px;
+        background-color: lavender;
+        padding: 30px 20px; /* top and bottom padding to center text */
+        text-align: center;
+        border: 2px solid purple;
+        margin: 20px auto;
+    }
+    .line-height-center {
+        width: 300px;
+        height: 100px;
+        background-color: lightpink;
+        line-height: 100px; /* equal to height for vertical center */
+        text-align: center;
+        border: 2px solid red;
+        margin: 20px auto;
+    }
+    .position-transform-center {
+        width: 200px;
+        height: 100px;
+        background-color: lightseagreen;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        border: 2px solid teal;
+    }
+    .flex-center {
+        width: 400px;
+        height: 200px;
+        background-color: lightsalmon;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid orange;
+        margin: 20px auto;
+    }
+    .opacity-box {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        margin: 10px;
+        display: inline-block;
+    }
+    .opacity-07 { opacity: 0.7; }
+    .opacity-03 { opacity: 0.3; }
+    .hover-opacity {
+        width: 150px;
+        height: 100px;
+        background-color: green;
+        transition: opacity 0.3s;
+        margin: 20px;
+    }
+    .hover-opacity:hover { opacity: 0.5; }
+    .transparent-box {
+        width: 300px;
+        height: 100px;
+        background-color: rgba(255, 0, 0, 0.5);
+        padding: 20px;
+        color: black;
+        border: 2px solid red;
+        margin: 20px auto;
+    }
+    .float-nav {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: lightgray;
+        overflow: hidden;
+    }
+    .float-nav li {
+        float: left;
+    }
+    .float-nav li a {
+        display: block;
+        padding: 14px 16px;
+        text-decoration: none;
+        color: black;
+    }
+    .float-nav li a:hover {
+        background-color: darkgray;
+    }
+    .active {
+        background-color: blue !important;
+        color: white !important;
+    }
+    .right-align {
+        float: right;
+    }
+    .border-nav li {
+        border-right: 1px solid #bbb;
+    }
+    .border-nav li:last-child {
+        border-right: none;
+    }
+    .fixed-nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: lightblue;
+        z-index: 1000;
+    }
+    body.fixed-padding {
+        padding-top: 50px;
+    }
+    .fixed-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: lightcoral;
+    }
+    .sticky-nav {
+        position: sticky;
+        top: 0;
+        background-color: lightgreen;
+        z-index: 1000;
+    }
+    .vertical-nav {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        width: 200px;
+        background-color: lightyellow;
+    }
+    .vertical-nav li a {
+        display: block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: black;
+    }
+    .vertical-nav li a:hover {
+        background-color: orange;
+    }
+    .full-height-nav {
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 200px;
+        background-color: lightcyan;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+    .full-height-nav li a {
+        display: block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: black;
+        text-align: center;
+        border-bottom: 1px solid #bbb;
+    }
+    .full-height-nav li a:hover {
+        background-color: lightblue;
+    }
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: white;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+    }
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+    .dropdown-content a {
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+    }
+    .dropdown-content a:hover {
+        background-color: lightgray;
+    }
+    .dropdown-right .dropdown-content {
+        right: 0;
+    }
+    .dropdown-content img {
+        width: 100%;
+        height: auto;
+    }
+    input {
+        padding: 10px;
+        margin: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    input:focus {
+        background-color: lightyellow;
+        border-color: blue;
+    }
+</style>
+<body>
+    <ul class="nav">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#service">Services</a></li>  
+    <li><a href="#contact">Contacts</a></li>
+    </ul>
+    <h1 style="text-align: center;">Heading</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        <span class="inline">abc</span> Expedita magni minima error saepe possimus voluptatem <br>
+        <span class="inline">abc</span> in delectus nobis, accusamus unde perferendis, quisquam voluptatibus, <br>
+        numquam ipsa <span class="inline">abc</span> accusantium incidunt commodi eos consequatur.</p>
+        <br><br>
+    <p>Lorem ipsum dolor sit amet consectetur<span class="inline-block">abc</span> adipisicing elit. Iure, doloremque. 
+        <br>Veniam, provident nobis veritatis nulla ratione placeat, <span class="inline-block">abc</span> exercitationem <br>
+         delectus labore cum eligendi rem <span class="inline-block">abc</span>  laudantium qui autem doloremque suscipit aliquam deserunt.</p> 
+    <br><br>
+    <img id="img1" src="flower.png" alt="flower">
+    <br><br>
+    <div class="centered-box">
+        This is a centered box
+    </div>
+    <div class="left-box">
+        This is a left box
+    </div>
+    <div class="right-box">
+        This is a right box
+    </div>
+    
+    <h2>Clearfix</h2>
+    <h3>Without Clearfix</h3>
+    <div class="container">
+        <div class="float-left">Float Left</div>
+        <div class="float-right">Float Right</div>
+    </div>
+    <p>Next content</p>
+    
+    <h3>With Clearfix</h3>
+    <div class="container clearfix">
+        <div class="float-left">Float Left</div>
+        <div class="float-right">Float Right</div>
+    </div>
+    <p>Next content</p>
+    
+    <h2>Using Position</h2>
+    <div class="position-container">
+        <div class="position-left">Left Box</div>
+        <div class="position-right">Right Box</div>
+    </div>
+    
+    <h2>Center Vertically Using Padding</h2>
+    <div class="vertical-center">
+        This text is centered vertically using padding.
+    </div>
+    
+    <h2>Using Line-Height</h2>
+    <div class="line-height-center">
+        Single line text centered vertically.
+    </div>
+    
+    <h2>Using Position + Transform</h2>
+    <div class="position-transform-center">
+        Centered with position and transform.
+    </div>
+    
+    <h2>Using Flexbox</h2>
+    <div class="flex-center">
+        Centered with flexbox.
+    </div>
+    
+    <h2>CSS Opacity</h2>
+    <div class="opacity-box">Opacity 1</div>
+    <div class="opacity-box opacity-07">Opacity 0.7</div>
+    <div class="opacity-box opacity-03">Opacity 0.3</div>
+    
+    <h2>Transparent Hover Effect</h2>
+    <div class="hover-opacity">Hover for opacity</div>
+    
+    <h2>Transparent Box</h2>
+    <div class="transparent-box">
+        This box has transparent background, text is clear.
+    </div>
+    
+    <h2>Horizontal Navigation Bar</h2>
+    <ul class="float-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Active / Current Link</h2>
+    <ul class="float-nav">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Right Aligned Navbar Links</h2>
+    <ul class="float-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li class="right-align"><a href="#">Services</a></li>
+        <li class="right-align"><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Border Dividers</h2>
+    <ul class="float-nav border-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Fixed Navigation Bar</h2>
+    <ul class="float-nav fixed-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div style="height: 1000px; background: linear-gradient(to bottom, white, gray);">
+        <p>Scroll down to see fixed nav. Content here.</p>
+    </div>
+    
+    <h2>Fixed Bottom Navbar</h2>
+    <ul class="float-nav fixed-bottom-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Sticky Navbar</h2>
+    <ul class="float-nav sticky-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div style="height: 500px; background: lightblue;">
+        <p>Scroll to see sticky nav.</p>
+    </div>
+    
+    <h2>Vertical Navigation Bar</h2>
+    <ul class="vertical-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2 style="margin-left: 220px;">Q24. Full Height Fixed Vertical Navbar</h2>
+    <ul class="full-height-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div style="margin-left: 220px; height: 500px; background: lightgreen;">
+        <p>Content beside fixed vertical nav.</p>
+    </div>
+    
+    <h2>Center Links & Add Border</h2>
+    <ul class="full-height-nav" style="position: static; width: 200px; height: auto;">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Basic Dropdown</h2>
+    <div class="dropdown">
+        <button>Dropdown</button>
+        <div class="dropdown-content">
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+        </div>
+    </div>
+    
+    <h2>Right-Aligned Dropdown Content</h2>
+    <div class="dropdown dropdown-right">
+        <button>Dropdown</button>
+        <div class="dropdown-content">
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+        </div>
+    </div>
+    
+    <h2>Dropdown Image</h2>
+    <div class="dropdown">
+        <button>Dropdown with Image</button>
+        <div class="dropdown-content">
+            <img src="flower.png" alt="Flower">
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+        </div>
+    </div>
+    
+    <h2>Dropdown Inside Navbar</h2>
+    <ul class="float-nav">
+        <li><a href="#">Home</a></li>
+        <li class="dropdown">
+            <a href="#">Dropdown</a>
+            <div class="dropdown-content">
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+            </div>
+        </li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <h2>Form Inputs</h2>
+    <form>
+        <input type="text" placeholder="Padded Input">
+        <input type="text" placeholder="Bordered Input">
+        <input type="text" placeholder="Focus for background change">
+        <input type="text" placeholder="Focus for border change">
+    </form>
+    
+</body>
+</html>
