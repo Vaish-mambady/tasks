@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<style>
+    body{
+        background-color: rgb(53, 47, 47);
+    }
+    h3{
+        color: black;
+    }
+    p{
+        color: black;
+    }
+    .carousel-inner img{
+        width: 100%;
+        height: 100%;
+    }
+</style>
+<body>
+    <div class="container-fluid">
+        <h1 class="text-white bg-dark">Laptop</h1>
+        <div id="id1" class="carousel slide" data-ride="carousel">
+            <ul class="carousel-indicators">
+                <li data-target="#demo" data-slide-to="0" class="active"></li>
+                <li data-target="#demo" data-slide-to="1"></li>
+                <li data-target="#demo" data-slide-to="2"></li>
+            </ul>
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="lap1.jpg" alt="a" width="500" height="500">
+                <div class="carousel-caption"><h3>Laptop 1</h3><p>New arrival</p></div>   
+            </div>
+            <div class="carousel-item"><img src="lap2.jpg" alt="b" width="500" height="500">
+                <div class="carousel-caption"><h3>Laptop</h3><p>Laptop from brand 2</p></div>   
+            </div>
+            <div class="carousel-item"><img src="lap3.jpg" alt="c" width="500" height="500">
+                <div class="carousel-caption"><h3>Laptop</h3><p>Laptop from brand 3</p></div>   
+            </div>
+        </div>
+        <br><br><br>
+    </div>
+    <div class="card-group">
+    <div class="card card-body">
+            <h4 class="card-title"> Laptop 1</h4>
+            <img src="lap1.jpg" alt="lap1" width="200" height="200">
+            <p class="card-text">Desc about laptop 1 Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo dolores dolore id voluptates officiis reiciendis eligendi eveniet eos inventore vero dolor quidem ex natus laudantium nobis, earum culpa voluptatem saepe!</p>
+            <p class="card-subtitle" style="text-align: center; font-weight: bold;"> price: $100</p>
+            <button type="button" class="btn btn-primary ">Add to cart</button>
+    </div>
+    <div class="card card-body">
+            <h4 class="card-title"> Laptop 1</h4>
+            <img src="lap2.jpg" alt="lap2" width="200" height="200">
+            <p class="card-text">Desc about laptop 2 Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo dolores dolore id voluptates officiis reiciendis eligendi eveniet eos inventore vero dolor quidem ex natus laudantium nobis, earum culpa voluptatem saepe!</p>
+            <p class="card-subtitle" style="text-align: center; font-weight: bold;"> price: $100</p>
+            <button type="button" class="btn btn-primary ">Add to cart</button>
+    </div>
+    <div class="card card-body">
+            <h4 class="card-title"> Laptop 1</h4>
+            <img src="lap3.jpg" alt="lap3" width="200" height="200">
+            <p class="card-text">Desc about laptop 3 Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo dolores dolore id voluptates officiis reiciendis eligendi eveniet eos inventore vero dolor quidem ex natus laudantium nobis, earum culpa voluptatem saepe!</p>
+            <p class="card-subtitle" style="text-align: center; font-weight: bold;"> price: $100</p>
+            <button type="button" class="btn btn-primary ">Add to cart</button>
+    </div>
+    </div>
+    <br><br><br>
+    <div class="container-fluid bg-light">
+    <ul class="list-group">
+        <h3>Categories</h3>
+        <li class="list-group-item d-flex justify-content-between align-items-center">Gaming Laptops</li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">Student Laptops</li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">Business Laptops</li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">Accessories</li>
+        <li class="list-group-item list-group-item-info d-flex justify-content-between align-items-center ">Special Offers</li>
+    </ul>
+    </div>
+    <br><br><br>
+    <div class="container-fluid bg-light pt-3 pb-3">
+        <h3>Order Status</h3>
+        <div class="progress">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width:70%">Order Shipped</div>
+        </div>
+    </div>
+    <br><br><br>
+    <div class="container-fluid bg-light pt-3 pb-3">
+        <ul class="pagination">
+            <li class="page-item"><a href="#" class="page-link">Previous</a></li>
+            <li class="page-item active"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">2</a></li>
+            <li class="page-item"><a href="#" class="page-link">3</a></li>
+            <li class="page-item"><a href="#" class="page-link">Next</a></li>
+        </ul>
+    </div>
+    <br><br>
+    <div class="container-fluid bg-light pt-3 pb-3">
+        <h3>Loading Products....</h3>
+        <div class="spinner-border"></div> <br> <br>
+        <div class="spinner-grow"></div>
+    </div>
+</body>
+</html>
